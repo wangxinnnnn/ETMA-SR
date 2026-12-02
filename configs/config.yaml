@@ -1,0 +1,20 @@
+{
+  "checkpoint_count": 100,
+  "checkpoint_interval": 500,
+  "minimum_segment_length": 3,
+  "maturity_alpha": 0.45,
+  "anchor_event_risk_penalty": 0.5,
+  "critical_rank_quantile": 0.25,
+  "tail_events": 4,
+  "smooth_width": 5,
+  "vote_lookback": 5,
+  "vote_lookahead": 10,
+  "local_half_window": 10,
+  "trend_half_window": 25,
+  "vote_offset": 0.5,
+  "damaged_tolerance_pp": 1,
+  "paired_gain_se_multiplier": 3,
+  "risk_numerical_epsilon": 1e-10,
+  "missing_critical_policy": "exclude-unsupported",
+  "invalid_stage_policy": "error"
+}

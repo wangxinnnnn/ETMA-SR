@@ -1,0 +1,1770 @@
+{
+  "schema": "etma-sr-archived-baselines-v1",
+  "description": "Source-selected checkpoint lists for the three paper-designated archived baselines. Not scoring functions for new runs.",
+  "runs": [
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "71477ce09fdc74715119367d9a0ced7b1061f13d26c5c9f916b285428a1b3891",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 24500,
+        "Plateau5": 40000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "1f49931c8af313cc2b5a0c1e5753d406f7dbd77f62c03db5f67c2c675d1979db",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 44000,
+        "Plateau5": 44500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "af64b2dc64ff6ad01f919f5f3cc7badc68c9143ea6c6ba21a832cc3a03a4bfa7",
+      "selections": {
+        "EventRank": 31500,
+        "LOEO-Vote": 31500,
+        "Plateau5": 32500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "882c2488a9b1ae2e13c17e31636992fada54167340086c27aa88beb111ac09b0",
+      "selections": {
+        "EventRank": 35500,
+        "LOEO-Vote": 36500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "bad3527985f2c9393bd2ccd9d63ca922f22084f6fe98d0586e411230146d65d3",
+      "selections": {
+        "EventRank": 44500,
+        "LOEO-Vote": 44500,
+        "Plateau5": 47000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "48de5dfe51a0fb9cfe0c295d72a333f2cd4250acf647ee537280a6c468bcd599",
+      "selections": {
+        "EventRank": 41000,
+        "LOEO-Vote": 49000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "2a13a318cd7085a2b12dc56dd614846cbf693fe42da1a3963e855889e941363a",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 47000,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "a450bde94050a76abc4ea0ec1f9da898408586c0ec11b5b0d4103a42192e70ae",
+      "selections": {
+        "EventRank": 34500,
+        "LOEO-Vote": 45500,
+        "Plateau5": 23500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "92193f1826d16800e23876bc579e99c6cbd25404066a0cb54df42d192b6484bb",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "4f38cf212739a18efc2e94b4bce6e3a5718a6e5c92d8f30d68dc9cd88fc21615",
+      "selections": {
+        "EventRank": 37000,
+        "LOEO-Vote": 35500,
+        "Plateau5": 39000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "1970de41c2bcb3b683a4edccfddd8e36daf2ac0c36507eef3db0c993cda03ab8",
+      "selections": {
+        "EventRank": 29000,
+        "LOEO-Vote": 29000,
+        "Plateau5": 38000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "2ba03f4a6a9cf02ab0f3fa9b942ea3ef66fbc17166000ba144e0e91a15ad3044",
+      "selections": {
+        "EventRank": 41000,
+        "LOEO-Vote": 25500,
+        "Plateau5": 45000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "49d60454419ae101c0ccb78e8751471c034852386ec6baf36878113e40133067",
+      "selections": {
+        "EventRank": 38500,
+        "LOEO-Vote": 38500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2025,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "338dd46c2ae392a8f8e5643a0d71359f468008350e57143fa74c5c3bf6bcf3e4",
+      "selections": {
+        "EventRank": 48000,
+        "LOEO-Vote": 14000,
+        "Plateau5": 19000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "2aabfaabb5c18fdc7f6492df52ec71319499eb17e22f64fdadf323263855d55d",
+      "selections": {
+        "EventRank": 36000,
+        "LOEO-Vote": 48000,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "f12dbcde383215a3707039bdc4509826c80d6a5ecd11eff33c41e822aeb79a28",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 30000,
+        "Plateau5": 48500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "e676901d0befd7433b46052f1a75a2e5f1902dbff3bb8af0c646f6580ae943a7",
+      "selections": {
+        "EventRank": 37500,
+        "LOEO-Vote": 43500,
+        "Plateau5": 41000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "d851a8b28127cb171da83940b411cee19438c650be438d447138898704fffa23",
+      "selections": {
+        "EventRank": 34000,
+        "LOEO-Vote": 48000,
+        "Plateau5": 24500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "d7f38f8d1d9a99633e48470eee98f6e7d28db566333d15ec4b3eb0d69dbf663e",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 22500,
+        "Plateau5": 32000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "ca3d45f33b0871d0ea39949ea840a022b105ce11f1bdcb1f946aa25c2331794d",
+      "selections": {
+        "EventRank": 43500,
+        "LOEO-Vote": 23500,
+        "Plateau5": 13000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "590ce6f20eb0e225926521999b0bf65ceef4f6cddf51716417d287f53c3aa846",
+      "selections": {
+        "EventRank": 43000,
+        "LOEO-Vote": 44000,
+        "Plateau5": 44000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "a1f591f8b3478ccedc9850ef455d346c46381a560917874cadadb26b88406d4f",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 32000,
+        "Plateau5": 25000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "c0b654f51902e98821c9af66872f0889334f2d7e78ec8334e4e4cfbf5e118da8",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 14500,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "a0dbb27f9b6b58aa228d53410a75ff6554ff96d9309ba94ffeff66c326a29b7d",
+      "selections": {
+        "EventRank": 43500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 27000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "b002ffe2257788493e6c73d3784e7bc39cd8ff6ecc5a0ac930000e0acf4f056d",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 39000,
+        "Plateau5": 40000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "42b9b5a504706bc3428b5ecdf90c334bf751d245a96247dbb0da240f46488551",
+      "selections": {
+        "EventRank": 41000,
+        "LOEO-Vote": 23000,
+        "Plateau5": 47000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "4348f8e0a82971cf4bdfadbbe99e53b115f94358e910e895a89cad0dbc656d1b",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 45500,
+        "Plateau5": 44500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2026,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "ef5eec99c0f32096c77b7731873060716fcc68807dbaa0e9adf7b39d29c8da4b",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 21000,
+        "Plateau5": 20000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "b7538d120a799f19b3cca599d85daa57d8852817fcd7c9630b3e72c3fa958c4b",
+      "selections": {
+        "EventRank": 38500,
+        "LOEO-Vote": 28000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "aad19a1aec78672402b02d5370c7d09924b4c9582b17220f9f1b0d1d0c9fd9b4",
+      "selections": {
+        "EventRank": 18000,
+        "LOEO-Vote": 18000,
+        "Plateau5": 26500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "e7db8a2b778a99c5cd892e587e00d05de3539b998f2f86846a758796e1e75d90",
+      "selections": {
+        "EventRank": 42000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 45000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "1d26ea9a3f7a2ff4d902c69b202324b20e30a1a6a4a7484a3ee0138a8b08196a",
+      "selections": {
+        "EventRank": 48000,
+        "LOEO-Vote": 48000,
+        "Plateau5": 45500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "7a675bafc71a527dc4b16e522ac88c956231590d5474a1584d7c136343f074d0",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "8461acc3c1af5687f5698eb6406d940bfb93f459759c954b2ce10d922eca43cf",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 34500,
+        "Plateau5": 13000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "c23652e6dcdd887daa671e9891483bbadc8ad738a76296a6d0e6ab701015ed8d",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 49500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "2cc3d235f176b875ca1eb20ec7d7c55eaf675c61729e8930eeb6a887d3b12c78",
+      "selections": {
+        "EventRank": 37000,
+        "LOEO-Vote": 36000,
+        "Plateau5": 40500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "e41b1670c783db0cbc1a905b5d2576ad8a69fe83a1e2c7598958c104db7b3235",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 35000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "b9b83d715583bb9b3eacd52ab06bdb6b7241958cac189c4e974b1eaf0e76b8f4",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 41000,
+        "Plateau5": 42000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "d80820bc0bb86e1447f123542416e1d8c1607539c9bbf5fb7674a120119691ec",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "d0b337fdf9b512ff2ab4b1daf72e7bd557271569e78ed8c8748bb935521a2542",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 44000,
+        "Plateau5": 44500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "31bcc47cd6581aa26aa8f0fd6ca406bcf081a94010cbd99144828cf6908ab5df",
+      "selections": {
+        "EventRank": 42500,
+        "LOEO-Vote": 37500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DamageFormer",
+        "seed": 2027,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "f5adbecda015f17e67372be1f01c60a201f33e147991d594455ad6eae843556e",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 17500,
+        "Plateau5": 17000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "d1261f57c66edaef914eaf1f4ccab12b0a397015117ba22173702cab8fcd2b2d",
+      "selections": {
+        "EventRank": 42500,
+        "LOEO-Vote": 43500,
+        "Plateau5": 42500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "b5caba14f49034f75b11118e8464142378007569295f53ef7429680d93da4e9c",
+      "selections": {
+        "EventRank": 38500,
+        "LOEO-Vote": 38500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "7fa64e39c373bb90a85d68cf3a40227f2a824b69f6208ecbbf9a45efeda4e30e",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 44000,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "d93d25f0705887977a0dbe29b68754f97062b6df9565f795395f06311fa426ef",
+      "selections": {
+        "EventRank": 47500,
+        "LOEO-Vote": 49500,
+        "Plateau5": 48500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "f16ed9a0bb44b8336c59af96fd5f299ee447449b015c4805f79b69e4d0c6ae9b",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 46500,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "b319780d0349a7482aac208e5a7e0c0faa2a14d515b46532a8c176dfff329e1d",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 40000,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "8d9aa3bdf6541fc69f691c980a0882d2734d0b35affbd1e4da447ff1d68c2430",
+      "selections": {
+        "EventRank": 45000,
+        "LOEO-Vote": 45000,
+        "Plateau5": 48500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "7086dce4b677d7a54c2b7b3ff0d0206565af5f138ccd728f900c0baf4f88ad9e",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 43500,
+        "Plateau5": 48000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "998eb382efd2aefa68fe24a2e9e515274c4fe8bbe0b2a7b28dc5a8285f315826",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 45500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "8a5e7c8b9f33d896cd928c31cad721c35d3b11a4f7f1ba69b03f841146841d3f",
+      "selections": {
+        "EventRank": 47500,
+        "LOEO-Vote": 41000,
+        "Plateau5": 45000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "76a1d55dcf2c96f2733584472ef59e4a71fce5992d2829dd24fd52415725d2c3",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 44000,
+        "Plateau5": 41500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "7da7190342669c619a0340f510c842114bd4f84824d63da05db91cfc54294c4f",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 47500,
+        "Plateau5": 44500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "97e1ddcc5f63ff2f5085172f3d97224e339a72691fc7a2aa6f220781ce012370",
+      "selections": {
+        "EventRank": 43000,
+        "LOEO-Vote": 43500,
+        "Plateau5": 42500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2025,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "a63b6467c1750a236362ba70fafcf9663ebfe7e2978911b56ac9186f0274b047",
+      "selections": {
+        "EventRank": 41500,
+        "LOEO-Vote": 32000,
+        "Plateau5": 40500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "582b7370e2ab3bbcba22bf9e26ac3147f359e725814c8c55bae492f15ace286d",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "5704b4c53e7506eabf7d2bba5f7fb9c47c43cc887a4cea0d29fd9dec565e143a",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 38500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "fdcfe20f3cdb9530a76058766005463441b0f708f7910a2327639fa56f9e28a0",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 34500,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "7f15b3a9c4257765777df40df5a1b0dedde7ec252c053f1faa6cc7c1fbbb1ff1",
+      "selections": {
+        "EventRank": 48000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "00a21f0d0953dada16ae0116c4baf81b8fbdc6e827734856bd6bcaec9165267a",
+      "selections": {
+        "EventRank": 46500,
+        "LOEO-Vote": 46500,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "76f3eece65600bec32938861cfcb95b2a978af993a811b884ccb37288a5140c8",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 49000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "9dd77059a2f5637a025ab4bc8142b41eb9d1c83f1436373e8aff4e47f12d5050",
+      "selections": {
+        "EventRank": 42000,
+        "LOEO-Vote": 42000,
+        "Plateau5": 44000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "7bea8f748fc6b3bc472b38ecee7d29ca53881b916f552cb70ad2f6cc8e710dd7",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 49500,
+        "Plateau5": 48500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "76aab321b1f938a2b6b83009cc4a693a6096901c0841ec0e6f4ce070260568f5",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 45500,
+        "Plateau5": 48000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "d39b8de342f811d26352f28327f2dd7c31654e8595c2e0e3d3f7cc38d4d4e3b7",
+      "selections": {
+        "EventRank": 44500,
+        "LOEO-Vote": 44500,
+        "Plateau5": 43500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "e286e5b32a4d3a8b3bd254eb889adfc7f36fbf89c7af7cb0e6063b1366cd6d82",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 49500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "c875b44bfba7aa2e486510dfb9da708a3e31019a295c87631e079bc04bcefc9f",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 49500,
+        "Plateau5": 42500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "4b0e5a9ca957c42a07f8384a016f5d85e6d15b298b7fde5ddda40f218d9ed810",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2026,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "4221744a36676facc25ed9c6fe10d1129d70e3501e038805390f102f9509ba8d",
+      "selections": {
+        "EventRank": 47500,
+        "LOEO-Vote": 43000,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "6ab2d1f2310d2e64699b2085768f805be52a39744580d1dc720ee074c0fe740d",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 42000,
+        "Plateau5": 41000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "25be72f9078b6f8f64598186239c28ec335252665021314773b4fec4959d5861",
+      "selections": {
+        "EventRank": 43000,
+        "LOEO-Vote": 43000,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "cc2fdda2b3ffba77e8bbbda410f75e8420e76496d01ebb8c18dfa01c06498cd9",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "44fa9235d29b889bc1c045d2b851ebfb14e9d47e444163aa6c2a06a50081679f",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 45500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "ed3f403a6c622da7a9f224248c6c03c799f8989ed2ccf56d73845669b70dc904",
+      "selections": {
+        "EventRank": 37000,
+        "LOEO-Vote": 37000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "eb88d0192e3f570599cd85d67ac0dedfcefedd34d7a98d8708471255fd972c39",
+      "selections": {
+        "EventRank": 46500,
+        "LOEO-Vote": 46500,
+        "Plateau5": 42500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "0eb044af28124a6ae40d6c22864608556f02f8156bd79fdf20ff6325998d6387",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 49500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "1ae42d6c8d76b1e2f4ddf4a42d4a338d4fb7364daea2a0ecb0cadab12414765a",
+      "selections": {
+        "EventRank": 38500,
+        "LOEO-Vote": 49500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "8ceb77fa60be7347f8ca2427115f8d63d483008d0d6ee275a6a45d119e74c622",
+      "selections": {
+        "EventRank": 44500,
+        "LOEO-Vote": 44500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "8f4375c8a67bae767fbdb60d88b0077217f713b32c7a2520339e38f38f55ce90",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 47000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "8c9cffed053d3205236c5ccbfa664bc78318e20a195bb3b50485f41a8013e15e",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 32000,
+        "Plateau5": 48500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "dafac7ba7cc2162c3ddfc8be52a2bd55dea3ebc4b611cd8d116aadcedab5f381",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 41500,
+        "Plateau5": 47000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "c9e5ce01efa798f1e5d3e80a200dcf1c12257aa0cedf1356c439f22aa85d26fd",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 47000,
+        "Plateau5": 48000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "DeepLabV3+",
+        "seed": 2027,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "61ce3cb4e4d9730a5da9ee657aa6ee3badc07975b3296d33214559a46c643e82",
+      "selections": {
+        "EventRank": 44000,
+        "LOEO-Vote": 25500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "907e38d7ce41a8bb05b1e30af44a87c13c1432931437d1fb40ed13375d05f5de",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 29500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "95da0f9088a62c4d3a5b57b132c18255f710c4643753291ed026b921c7417e50",
+      "selections": {
+        "EventRank": 43000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "0403207aa5ab828f204deccd39f6208a7c64d2012be41d742616d7faad4b45ed",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "7d04664e572d1fb6006133b1d02d904f47dc90b887fe3cfd2dee4f61bc14b6c3",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 49000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "f80492a4aa13bd7c6317a36464fe2336fd65ef223a8b161c284920981d3fbc5b",
+      "selections": {
+        "EventRank": 46500,
+        "LOEO-Vote": 46500,
+        "Plateau5": 35000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "8545a2b6b18fbf044432b2e99c3a3afbd42ef01112c6bb862e364951cadb5bd9",
+      "selections": {
+        "EventRank": 45500,
+        "LOEO-Vote": 45500,
+        "Plateau5": 45500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "bb7138b6f133bef31ba678bdaa43fef2f3232cad1b018e3152504300339e1cc1",
+      "selections": {
+        "EventRank": 47500,
+        "LOEO-Vote": 47500,
+        "Plateau5": 47000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "732619d47ce51c451d4fa2cb08249b75dc8c926a7afbe6a721367eef82125ff9",
+      "selections": {
+        "EventRank": 37500,
+        "LOEO-Vote": 39500,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "290f523e963c50b708597a6b3bd0c24e7a203dbe5f5df65e4658efefbb7a1117",
+      "selections": {
+        "EventRank": 50000,
+        "LOEO-Vote": 44500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "28c658d5cb9bf81ef05efd30dffc1d2381fcb0a554e16fa4262b810a83f9d0c6",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "35e886969c4fb9eb1e2bda1fedff5f72a9e0e30203697ee40bd605dea3df2892",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 43500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "71c28268908ac21562d76dc50f31a552af5702bef177e1280513fee9497f93d5",
+      "selections": {
+        "EventRank": 39000,
+        "LOEO-Vote": 19000,
+        "Plateau5": 39500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "bf478d33d61f205a9b27608d5f9aebd30463c17c83ee4db12981daf922c41c2a",
+      "selections": {
+        "EventRank": 46500,
+        "LOEO-Vote": 44000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2025,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "701c00f1fbd45dbb19162739505391942ea88253ef2093043efc22d6563eb24f",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 48500,
+        "Plateau5": 47500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "020a6f17cec009b17225f380726fbf338431ce486ad46594577cd9498995f5ee",
+      "selections": {
+        "EventRank": 41000,
+        "LOEO-Vote": 48500,
+        "Plateau5": 49500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "2533bed9d1374595a646c0141f16a340738e15e17b436373c1bc13f6c29f6e3b",
+      "selections": {
+        "EventRank": 32500,
+        "LOEO-Vote": 39500,
+        "Plateau5": 39000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "ea615d540ba53bb1b31d2947c9ac8b844be473c025b61e55f1eb5966ad5d07c2",
+      "selections": {
+        "EventRank": 49500,
+        "LOEO-Vote": 49000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "7ae0a3a66afd0a08f64cb0b246e7f16c671e8c57dc0809fa93566bb54ae04078",
+      "selections": {
+        "EventRank": 40500,
+        "LOEO-Vote": 33000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "69f58326208b39ef7b13e81f1e23ea9281c76da573a045af155dcb3ddee989c4",
+      "selections": {
+        "EventRank": 31500,
+        "LOEO-Vote": 39500,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "a41bec3b1128b8bf61c79dc6cfe276eb026726aa42a2f289e8ec7e51be396302",
+      "selections": {
+        "EventRank": 36000,
+        "LOEO-Vote": 49500,
+        "Plateau5": 39000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "83c07e38fbe8ad0e1fc298db0adb107396f82c6c1816f934963f22d7843c12fc",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 48000,
+        "Plateau5": 40000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "65f6e59cd807fb665ddbcbdb9ff61d77b657c445141ec70f38184eb3cd42df0a",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 47000,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "215a84cae2f21f490e35737dc84106efeb44f2c39d514930e4c354702393a618",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 44000,
+        "Plateau5": 49500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "aaf1f3d5e507c82d31492eac017a9105b0c80474b71ffcdd4c53d0bda9c52219",
+      "selections": {
+        "EventRank": 43500,
+        "LOEO-Vote": 35000,
+        "Plateau5": 40500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "ab1411520ff291be525cffd6060c8916701a983f20f6ad7c8947847db02de8e1",
+      "selections": {
+        "EventRank": 35000,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "5de73280c782bacadb43fc0cf4ba5562f3c9aa56f26a754776fb80b12fd58566",
+      "selections": {
+        "EventRank": 48000,
+        "LOEO-Vote": 42000,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "b788625519269ffb3db9b31ae5746ac5a14f2658a1c1600cb5235e7071da8888",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 45000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2026,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "08c6903ee82ab66d5c6d917a8a175f267b1037fd4f26b478a554144f97284b40",
+      "selections": {
+        "EventRank": 46500,
+        "LOEO-Vote": 50000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "bata-explosion"
+      },
+      "source_fingerprint": "7e71ccf1d78aef6ea708ff336b80ce4b0dc34b8ce196f3a0aff483d168cf5531",
+      "selections": {
+        "EventRank": 43000,
+        "LOEO-Vote": 47000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "beirut-explosion"
+      },
+      "source_fingerprint": "43160f7fd6d72c64d224ab89ca124f016b240a5412238251d941093e7f2b84dc",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 46000,
+        "Plateau5": 45000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "libya-flood"
+      },
+      "source_fingerprint": "1e8978eb4bcb8366e3eaf29545990c761f9968edfe0043af53220c5bf845a302",
+      "selections": {
+        "EventRank": 42500,
+        "LOEO-Vote": 44000,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "congo-volcano"
+      },
+      "source_fingerprint": "078418701596c0d685f887f48ef41e1454c53dfd9505aceadc53f357a2d1d65d",
+      "selections": {
+        "EventRank": 42000,
+        "LOEO-Vote": 42000,
+        "Plateau5": 42500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "haiti-earthquake"
+      },
+      "source_fingerprint": "17484dfe98a2f3785711edbf48866b6318ab35d398d71a405eb239f98d2d94bc",
+      "selections": {
+        "EventRank": 47500,
+        "LOEO-Vote": 47500,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "hawaii-wildfire"
+      },
+      "source_fingerprint": "86c133543aa46a7d9cb3d8cf2ba00e1808f0b3bddd2865fb0d622d3cf8bb9924",
+      "selections": {
+        "EventRank": 49000,
+        "LOEO-Vote": 49000,
+        "Plateau5": 49500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "la_palma-volcano"
+      },
+      "source_fingerprint": "b1cb8f9d34f0e8992a64117e8d13b93ae9c01068cfa364b05f66443379e1367f",
+      "selections": {
+        "EventRank": 48500,
+        "LOEO-Vote": 24000,
+        "Plateau5": 24000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "marshall-wildfire"
+      },
+      "source_fingerprint": "b07e04ca5ee50da401a490c25d2903c6099a37f4eee02718327e3811798fff5d",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 34000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "mexico-hurricane"
+      },
+      "source_fingerprint": "98a8c857192a72ff59c5fc7e2e14c47f2a865ff6603aeac0b2484272b2dfa773",
+      "selections": {
+        "EventRank": 47000,
+        "LOEO-Vote": 47000,
+        "Plateau5": 46500
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "morocco-earthquake"
+      },
+      "source_fingerprint": "aa6d4788400ec75ee30a46cd4a0e18d8848366bb2b62ee42b31cbbe79fbffc76",
+      "selections": {
+        "EventRank": 46000,
+        "LOEO-Vote": 40000,
+        "Plateau5": 50000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "myanmar-hurricane"
+      },
+      "source_fingerprint": "bb63c2b33ffedbf9743c05b7029dcd8e756c7fd48f501e5e44d90aec947574fd",
+      "selections": {
+        "EventRank": 37500,
+        "LOEO-Vote": 37500,
+        "Plateau5": 48000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "noto-earthquake"
+      },
+      "source_fingerprint": "d636d4c0c44eb2d5a94433370c0b6c3dfc4722da7a5a5172c12870fac7d5b684",
+      "selections": {
+        "EventRank": 42500,
+        "LOEO-Vote": 42500,
+        "Plateau5": 43000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "turkey-earthquake"
+      },
+      "source_fingerprint": "ca980580f2cd305294d2c67fb3af290afa84a77b384c0f5bd3a770ca09aaa751",
+      "selections": {
+        "EventRank": 43500,
+        "LOEO-Vote": 42500,
+        "Plateau5": 46000
+      }
+    },
+    {
+      "run": {
+        "dataset": "BRIGHT",
+        "model": "SiamCRNN",
+        "seed": 2027,
+        "held_out_event": "ukraine-conflict"
+      },
+      "source_fingerprint": "0e6e8c6ef16d1527ab7c6e2eda64a841c4ad69588884412ffa6e901cc3164886",
+      "selections": {
+        "EventRank": 41500,
+        "LOEO-Vote": 41500,
+        "Plateau5": 49500
+      }
+    }
+  ]
+}

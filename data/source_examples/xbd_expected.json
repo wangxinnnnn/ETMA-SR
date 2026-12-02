@@ -1,0 +1,97 @@
+{
+  "etma_sr": {
+    "candidate_updates": {
+      "E": 2000,
+      "T": 5500,
+      "M": 10000,
+      "A": 28000
+    },
+    "candidate_indices": {
+      "E": 3,
+      "T": 10,
+      "M": 19,
+      "A": 55
+    },
+    "first_break_indices": [
+      5,
+      3,
+      4,
+      4,
+      4,
+      10,
+      3,
+      5,
+      5,
+      5,
+      5
+    ],
+    "second_break_indices": [
+      65,
+      38,
+      43,
+      38,
+      44,
+      69,
+      18,
+      38,
+      38,
+      44,
+      38
+    ],
+    "mature_target_level": 41.61581143183553,
+    "votes": {
+      "E": 0,
+      "T": 0,
+      "M": 5,
+      "A": 6
+    },
+    "risk_margins": {
+      "vote": 0.045454545454545456,
+      "tail": 2.1391104280062905,
+      "dam": 3.5166245749892244,
+      "flat": 2.20359446249247,
+      "hard": 1.3289006211640517
+    },
+    "unified_risk": 0.045454545454545456,
+    "initial_role": "A",
+    "flags": {
+      "g_T": true,
+      "g_slope": false
+    },
+    "negative_background_damaged_fpr": [
+      -0.004400258871826863,
+      -0.0019315739627050869,
+      -0.0021201703364122507,
+      -0.0014778917698345406
+    ],
+    "aug_damaged_tail_slopes": [
+      -0.007282154354892582,
+      -0.013708532010891063,
+      -0.0020098365499661387,
+      -0.1672701986098232
+    ],
+    "selected_role": "A",
+    "selected_update": 28000,
+    "target_used_for_selection": false
+  },
+  "baselines": {
+    "Pooled": {
+      "selected_update": 46500
+    },
+    "EventMacro": {
+      "selected_update": 46500
+    },
+    "EventRisk": {
+      "selected_update": 28000
+    },
+    "Within0.5": {
+      "selected_update": 39000
+    },
+    "Rank-Anchor": {
+      "selected_update": 28000
+    },
+    "MeanMinusSD": {
+      "selected_update": 11500
+    }
+  }
+}

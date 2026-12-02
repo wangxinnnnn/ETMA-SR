@@ -1,0 +1,161 @@
+{
+  "etma_sr": {
+    "candidate_updates": {
+      "E": 3000,
+      "T": 11500,
+      "M": 15000,
+      "A": 31500
+    },
+    "candidate_indices": {
+      "E": 5,
+      "T": 22,
+      "M": 29,
+      "A": 62
+    },
+    "first_break_indices": [
+      6,
+      5,
+      6,
+      6,
+      10,
+      6,
+      7,
+      5,
+      6,
+      7,
+      6,
+      10,
+      6
+    ],
+    "second_break_indices": [
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      49,
+      39,
+      49,
+      49,
+      40,
+      49,
+      41
+    ],
+    "mature_target_level": 50.620623616203346,
+    "votes": {
+      "E": 0,
+      "T": 5,
+      "M": 8,
+      "A": 0
+    },
+    "risk_margins": {
+      "vote": -0.6538461538461539,
+      "tail": 0.8118499135780155,
+      "dam": 3.802850085451075,
+      "flat": 1.6980061785536082,
+      "hard": 0.33270231475474565
+    },
+    "unified_risk": -0.6538461538461539,
+    "initial_role": "M",
+    "flags": {
+      "g_T": true,
+      "g_slope": false
+    },
+    "negative_background_damaged_fpr": [
+      -0.005722096409350948,
+      -0.004617841464829706,
+      -0.0037342746335905135,
+      -0.0027783565683738047
+    ],
+    "aug_damaged_tail_slopes": [
+      0.007814268306637565,
+      0.0016437755962508925,
+      -0.009632292490671227,
+      -0.04988618557972385
+    ],
+    "selected_role": "T",
+    "selected_update": 11500,
+    "target_used_for_selection": false
+  },
+  "baselines": {
+    "Pooled": {
+      "selected_update": 47000
+    },
+    "EventMacro": {
+      "selected_update": 31500
+    },
+    "WorstClass": {
+      "selected_update": 20500
+    },
+    "EventRisk": {
+      "selected_update": 32500
+    },
+    "MeanMinusSD": {
+      "selected_update": 32000
+    },
+    "Mean-1.645SE": {
+      "selected_update": 32500
+    },
+    "CVaR-Clean": {
+      "selected_update": 32000
+    },
+    "QRM-Clean": {
+      "selected_update": 49000
+    },
+    "MAD-Proxy": {
+      "selected_update": 47000
+    },
+    "PrincipledProxy": {
+      "selected_update": 50000
+    },
+    "ClusterVal-Proxy": {
+      "selected_update": 41500
+    },
+    "AugVal": {
+      "selected_update": 31500
+    },
+    "Aug-Risk": {
+      "selected_update": 27000
+    },
+    "CVaR-Aug": {
+      "selected_update": 27500
+    },
+    "Aug-Median": {
+      "selected_update": 28500
+    },
+    "CleanAug": {
+      "selected_update": 31500
+    },
+    "QRM-Aug": {
+      "selected_update": 27500
+    },
+    "Shift-Mean": {
+      "selected_update": 31500
+    },
+    "Shift-Tail": {
+      "selected_update": 39500
+    },
+    "Rolling5": {
+      "selected_update": 49000
+    },
+    "Last": {
+      "selected_update": 50000
+    },
+    "Within0.5": {
+      "selected_update": 27000
+    },
+    "Rank-Anchor": {
+      "selected_update": 31500
+    },
+    "EventRank": {
+      "selected_update": 31500
+    },
+    "LOEO-Vote": {
+      "selected_update": 31500
+    },
+    "Plateau5": {
+      "selected_update": 32500
+    }
+  }
+}
